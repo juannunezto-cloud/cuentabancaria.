@@ -1,8 +1,8 @@
-class CentaBarbarian {
+class Centabancaria {
 
     private double saldo;
 
-    public CentaBarbarian() {
+    public Centabancaria() {
         this.saldo = 0.0;
     }
 
@@ -34,9 +34,7 @@ class CentaBarbarian {
     }
 
 
-    public static void main(String[] args) {
-        CentaBarbarian cuenta = new CentaBarbarian();
-        cuenta.depositar(500);
+    
         cuenta.retirar(200);
         System.out.println("Saldo final: " + cuenta.getSaldo());
     }
