@@ -1,8 +1,8 @@
-class CentaBarbarian {
+class Cuetabancaria {
 
     private double saldo;
 
-    public CentaBarbarian() {
+    public Cuentabancaria() {
         this.saldo = 0.0;
     }
 
